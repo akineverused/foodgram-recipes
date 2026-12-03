@@ -1,0 +1,119 @@
+
+{
+  "recipes": [
+    {
+      "id": 1,
+      "name": "Chicken Pasta",
+      "ingredients": [
+        "200g pasta",
+        "250g chicken",
+        "150ml cream",
+        "2 cloves garlic",
+        "Salt",
+        "Black pepper"
+      ],
+      "instructions": [
+        "Boil the pasta until ready.",
+        "Cut the chicken into small pieces.",
+        "Fry the chicken with garlic.",
+        "Add cream, salt and pepper.",
+        "Mix with pasta and serve."
+      ],
+      "prepTimeMinutes": 10,
+      "cookTimeMinutes": 20,
+      "cuisine": "Italian",
+      "image": ""
+    },
+    {
+      "id": 2,
+      "name": "Beef Fried Rice",
+      "ingredients": [
+        "200g rice",
+        "200g beef",
+        "1 carrot",
+        "1 onion",
+        "2 tablespoons soy sauce"
+      ],
+      "instructions": [
+        "Cook the rice.",
+        "Cut beef and vegetables.",
+        "Fry beef until cooked.",
+        "Add vegetables and cook.",
+        "Add rice and soy sauce, then mix."
+      ],
+      "prepTimeMinutes": 15,
+      "cookTimeMinutes": 20,
+      "cuisine": "Asian",
+      "image": ""
+    },
+    {
+      "id": 3,
+      "name": "Classic Pancakes",
+      "ingredients": [
+        "200g flour",
+        "250ml milk",
+        "1 egg",
+        "2 tablespoons sugar",
+        "1 teaspoon baking powder"
+      ],
+      "instructions": [
+        "Mix flour, sugar and baking powder.",
+        "Add milk and egg.",
+        "Whisk until smooth.",
+        "Cook pancakes in a heated pan.",
+        "Serve warm."
+      ],
+      "prepTimeMinutes": 10,
+      "cookTimeMinutes": 15,
+      "cuisine": "European",
+      "image": ""
+    },
+    {
+      "id": 4,
+      "name": "Greek Salad",
+      "ingredients": [
+        "2 tomatoes",
+        "1 cucumber",
+        "100g feta cheese",
+        "Olives",
+        "Olive oil"
+      ],
+      "instructions": [
+        "Cut tomatoes and cucumber.",
+        "Add olives.",
+        "Cut feta cheese into cubes.",
+        "Add olive oil and mix gently."
+      ],
+      "prepTimeMinutes": 10,
+      "cookTimeMinutes": 0,
+      "cuisine": "Greek",
+      "image": ""
+    },
+    {
+      "id": 5,
+      "name": "Potato Soup",
+      "ingredients": [
+        "4 potatoes",
+        "1 carrot",
+        "1 onion",
+        "1 liter water",
+        "Salt",
+        "Black pepper"
+      ],
+      "instructions": [
+        "Peel and cut the vegetables.",
+        "Boil water in a pot.",
+        "Add potatoes, carrot and onion.",
+        "Cook until vegetables are soft.",
+        "Add salt and pepper."
+      ],
+      "prepTimeMinutes": 10,
+      "cookTimeMinutes": 25,
+      "cuisine": "European",
+      "image": ""
+    }
+  ],
+  "total": 5,
+  "skip": 0,
+  "limit": 5
+}
