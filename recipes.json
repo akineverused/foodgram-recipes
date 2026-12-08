@@ -3,7 +3,8 @@
   "recipes": [
     {
       "id": 1,
-      "name": "Chicken Pasta",
+      "title": "Chicken Pasta",
+      "description": "Creamy pasta with tender chicken and garlic.",
       "ingredients": [
         "200g pasta",
         "250g chicken",
@@ -22,11 +23,14 @@
       "prepTimeMinutes": 10,
       "cookTimeMinutes": 20,
       "category": "Главное блюдо",
-      "image": ""
+      "image": "",
+      "authorId": "dummyjson",
+      "authorName": "DummyJSON"
     },
     {
       "id": 2,
-      "name": "Beef Fried Rice",
+      "title": "Beef Fried Rice",
+      "description": "Fried rice with beef, vegetables and soy sauce.",
       "ingredients": [
         "200g rice",
         "200g beef",
@@ -44,11 +48,14 @@
       "prepTimeMinutes": 15,
       "cookTimeMinutes": 20,
       "category": "Главное блюдо",
-      "image": ""
+      "image": "",
+      "authorId": "dummyjson",
+      "authorName": "DummyJSON"
     },
     {
       "id": 3,
-      "name": "Classic Pancakes",
+      "title": "Classic Pancakes",
+      "description": "Soft homemade pancakes for a delicious breakfast.",
       "ingredients": [
         "200g flour",
         "250ml milk",
@@ -66,11 +73,14 @@
       "prepTimeMinutes": 10,
       "cookTimeMinutes": 15,
       "category": "Завтрак",
-      "image": ""
+      "image": "",
+      "authorId": "dummyjson",
+      "authorName": "DummyJSON"
     },
     {
       "id": 4,
-      "name": "Greek Salad",
+      "title": "Greek Salad",
+      "description": "Fresh Greek salad with tomatoes, cucumber and feta cheese.",
       "ingredients": [
         "2 tomatoes",
         "1 cucumber",
@@ -87,11 +97,14 @@
       "prepTimeMinutes": 10,
       "cookTimeMinutes": 0,
       "category": "Перекус",
-      "image": ""
+      "image": "",
+      "authorId": "dummyjson",
+      "authorName": "DummyJSON"
     },
     {
       "id": 5,
-      "name": "Potato Soup",
+      "title": "Potato Soup",
+      "description": "Warm and comforting soup with potatoes and vegetables.",
       "ingredients": [
         "4 potatoes",
         "1 carrot",
@@ -110,7 +123,9 @@
       "prepTimeMinutes": 10,
       "cookTimeMinutes": 25,
       "category": "Главное блюдо",
-      "image": ""
+      "image": "",
+      "authorId": "dummyjson",
+      "authorName": "DummyJSON"
     }
   ],
   "total": 5,
