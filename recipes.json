@@ -21,7 +21,6 @@
       ],
       "prepTimeMinutes": 10,
       "cookTimeMinutes": 20,
-      "cuisine": "Italian",
       "category": "Главное блюдо",
       "image": ""
     },
@@ -44,7 +43,6 @@
       ],
       "prepTimeMinutes": 15,
       "cookTimeMinutes": 20,
-      "cuisine": "Asian",
       "category": "Главное блюдо",
       "image": ""
     },
@@ -67,7 +65,6 @@
       ],
       "prepTimeMinutes": 10,
       "cookTimeMinutes": 15,
-      "cuisine": "European",
       "category": "Завтрак",
       "image": ""
     },
@@ -89,7 +86,6 @@
       ],
       "prepTimeMinutes": 10,
       "cookTimeMinutes": 0,
-      "cuisine": "Greek",
       "category": "Перекус",
       "image": ""
     },
@@ -113,7 +109,6 @@
       ],
       "prepTimeMinutes": 10,
       "cookTimeMinutes": 25,
-      "cuisine": "European",
       "category": "Главное блюдо",
       "image": ""
     }
